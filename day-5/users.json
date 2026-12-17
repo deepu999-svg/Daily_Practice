@@ -1,0 +1,15 @@
+{
+    "default@gmail.com": [
+        "password",
+        [
+            "content"
+        ]
+    ],
+    "deepak@gmail.com": [
+        "deepak123",
+        [
+            "namste",
+            "i am deepak"
+        ]
+    ]
+}
