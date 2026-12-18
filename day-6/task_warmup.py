@@ -25,6 +25,7 @@ def complete_task(task_id):
             task["done"]=True
             flag=1
             print(f"task_id <{task_id}> is marked done")
+            return
     if flag==0:
         print(f"task assigned with id {task_id} is not found")
 
