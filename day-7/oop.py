@@ -47,7 +47,7 @@ class Admin(Todoitem):
 user1 = Todoitem("go to walking", "deepak")
 user2 = Todoitem("go to wash room", "farooq")
 user1.add_task("go to sleep")
-
+#lets go
 admin1 = Admin()
 admin1.del_task(user1, 1)  
 admin1.del_task(user1, 9)  
