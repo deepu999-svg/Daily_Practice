@@ -6,5 +6,4 @@ class Solution:
             if (target-num) in nums_dict:
                 return nums_dict[target-num],i
             nums_dict[num]=i
-
-        
+#leetcode frest start    
