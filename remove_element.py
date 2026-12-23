@@ -9,3 +9,4 @@ print(removeElement(k,3))
 #we can do it even form front but we need to ofset the indices every time we pop so i came from back and this has the best runtime and storage
 #its hard to slove medium problems for now im only caplble of solving easy that to with few wrong tries 
 #buts that's progress i belive 
+print("no more day files form today there will be leetcode folder")
