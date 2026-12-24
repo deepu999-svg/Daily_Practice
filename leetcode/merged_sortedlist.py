@@ -16,3 +16,4 @@ def mergeTwoLists(list1: ListNode | None, list2: ListNode | None) -> ListNode | 
         tail = tail.next
     tail.next = list1 or list2
     return dummy.next
+# merging two sorted list in best time complexity
