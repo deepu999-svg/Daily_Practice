@@ -5,3 +5,4 @@ def climbStairs(n: int) -> int:
     for _ in range(3, n + 1):
         prev2, prev1 = prev1, prev2 + prev1
     return prev1
+#nice one 
