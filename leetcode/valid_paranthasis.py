@@ -8,3 +8,4 @@ def isValid(s: str) -> bool:
         else:
             stack.append(ch)
     return not stack
+#dict are tooo opppp (over powered)
