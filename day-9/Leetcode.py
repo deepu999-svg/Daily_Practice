@@ -7,7 +7,7 @@ class Solution:
     def addTwoNumbers(self, l1: ListNode | None, l2: ListNode | None) -> ListNode | None:
         
 
-
+#not the optimal solution but my own
     
         def the_ll(sum : int):
             p=str(sum)[::-1]
