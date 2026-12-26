@@ -1,4 +1,3 @@
-# Definition for a binary tree node.
 import copy
 class TreeNode:
     def __init__(self, val=0, left=None, right=None):
@@ -8,8 +7,6 @@ class TreeNode:
 class Solution:
     def isSameTree(self, p: TreeNode | None, q: TreeNode | None) -> bool:
         l1=[]
-        
-
         def inorder(root):
             if root is None:
                 l1.append("null")
@@ -37,4 +34,25 @@ class Solution:
         else:
             return False
 
-# it is normal approach but i came up with on my own and it has the best time complexity 
+
+if __name__ == "__main__":
+    solution = Solution()
+
+    # Identical trees
+    p = TreeNode(1, TreeNode(2), TreeNode(3))
+    q = TreeNode(1, TreeNode(2), TreeNode(3))
+    print(solution.isSameTree(p, q))
+
+    # Trees with the same values in a different structure
+    p = TreeNode(1, TreeNode(2), None)
+    q = TreeNode(1, None, TreeNode(2))
+    print(solution.isSameTree(p, q))
+
+    # Different values
+    p = TreeNode(1, TreeNode(2), TreeNode(1))
+    q = TreeNode(1, TreeNode(1), TreeNode(2))
+    print(solution.isSameTree(p, q))
+
+    # Both trees are empty
+    print(solution.isSameTree(None, None))
+
