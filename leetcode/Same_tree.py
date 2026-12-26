@@ -37,4 +37,4 @@ class Solution:
         else:
             return False
 
-        
+# i took lot of time on this i dont know why but i di  it my self and my own method 
