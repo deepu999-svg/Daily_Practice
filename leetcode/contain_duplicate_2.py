@@ -11,4 +11,4 @@ class Solution:
 
         return False
 
-# at first i tried the dict but i didnt track the last seen index instead i tracted the couts thats why i failed beacause it didnt tract last occurence so i coundnt check the second constraint
+#nice brain freezer the discription  is lot confusing
