@@ -56,3 +56,4 @@ if __name__ == "__main__":
     # Both trees are empty
     print(solution.isSameTree(None, None))
 
+
