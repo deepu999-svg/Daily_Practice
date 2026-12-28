@@ -10,3 +10,5 @@ class Solution:
             last_seen[num] = i  # insert or update latest index
 
         return False
+
+# at first i tried the dict but i didnt track the last seen index instead i tracted the couts thats why i failed beacause it didnt tract last occurence so i coundnt check the second constraint
